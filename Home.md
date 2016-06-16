@@ -1,5 +1,12 @@
 Welcome to the ROS-queries-and-solutions wiki!
 
+### Good tutorials to read:
+1. [http://correll.cs.colorado.edu/?p=2807](http://correll.cs.colorado.edu/?p=2807)
+2. [https://www.clearpathrobotics.com/assets/guides/ros/](https://www.clearpathrobotics.com/assets/guides/ros/)
+3. [ROS cheatsheet](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/ROS_Cheat_Sheet_Hydro.pdf)
+
+***
+
 ### Check frame_id of pointcloud:
 Run the following on terminal but substitute <point_cloud_topic> with appropriate topic name:
 ```
@@ -9,3 +16,24 @@ Create a new tf frame linked to /map:
 ```
 $ rosrun tf static_transform_publisher 0 0 0 0 0 0 /map <point_cloud_frame_id> 100
 ```
+
+***
+
+### remove directory contents:
+To remove the folder with all its contents(including all interior folders):
+
+`rm -rf /path/to/directory`
+
+To remove all the contents of the folder(including all interior folders) but not the folder itself:
+
+`rm -rf /path/to/directory/*`
+
+To remove all the "files" from inside a folder(not removing interior folders):
+
+`rm -f /path/to/directory/*`
+
+rm - stands for "remove"
+
+-f - stands for "force" which is helpful when you don't want to be asked/prompted if you want to remove an archive, for example.
+
+-r - stands for "recursive" which means that you want to go recursively down every folder and remove everything.
