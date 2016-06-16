@@ -19,7 +19,7 @@ $ rosrun tf static_transform_publisher 0 0 0 0 0 0 /map <point_cloud_frame_id> 1
 
 ***
 
-### remove directory contents:
+### Remove directory contents:
 To remove the folder with all its contents(including all interior folders):
 
 `rm -rf /path/to/directory`
@@ -37,3 +37,8 @@ rm - stands for "remove"
 -f - stands for "force" which is helpful when you don't want to be asked/prompted if you want to remove an archive, for example.
 
 -r - stands for "recursive" which means that you want to go recursively down every folder and remove everything.
+***
+###Copy all content from one directory to another:
+You can copy the content of a folder /source to another existing folder /dest with the command
+
+`cp -a /source/. /dest/`
