@@ -3,7 +3,7 @@ Welcome to the ROS-queries-and-solutions wiki!
 ### Good tutorials to read:
 1. [http://correll.cs.colorado.edu/?p=2807](http://correll.cs.colorado.edu/?p=2807)
 2. [https://www.clearpathrobotics.com/assets/guides/ros/](https://www.clearpathrobotics.com/assets/guides/ros/)
-3. [ROS cheatsheet](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/ROS_Cheat_Sheet_Hydro.pdf)
+3. [ROS cheatsheet](http://www.clearpathrobotics.com/ros-cheat-sheet)
 
 ***
 
