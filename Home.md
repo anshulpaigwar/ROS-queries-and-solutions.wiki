@@ -97,7 +97,7 @@ fo
 And hit upward arrow command will soon appear.
 ***
 
-2.Go to software center and install following:
+2. Go to software center and install following:
  * Chromium browser (definetly the best browser)
  * Synaptic Package manager (very useful to check broken packages and repair them)
  * VLC player (yeah supports all kind of video and music file)
@@ -105,4 +105,4 @@ And hit upward arrow command will soon appear.
  * Geany (very lightweight and easy to use ide for all your codes)
  * UGet (IDM for ubuntu)
 
-3.Another thing you might want to install is Foxit_reader for pdfs. If you read lot of research paper this supports annotations and text highlighting. (similar to adobe reader)
+3. Another thing you might consider to install is Foxit_reader for pdfs. If you read lot of research paper this supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
