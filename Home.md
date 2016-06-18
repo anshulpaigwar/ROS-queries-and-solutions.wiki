@@ -95,14 +95,14 @@ All I need to do is enter:
 fo
 ````
 And hit upward arrow command will soon appear.
+***
 
-2. Go to software center and install following:
+2.Go to software center and install following:
+ * Chromium browser (definetly the best browser)
+ * Synaptic Package manager (very useful to check broken packages and repair them)
+ * VLC player (yeah supports all kind of video and music file)
+ * Record my desktop (very handy tool to record screen results of your project)
+ * Geany (very lightweight and easy to use ide for all your codes)
+ * UGet (IDM for ubuntu)
 
-* Chromium browser (definetly the best browser)
-* Synaptic Package manager (very useful to check broken packages and repair them)
-* VLC player (yeah supports all kind of video and music file)
-* Record my desktop (very handy tool to record screen results of your project)
-* Geany (very lightweight and easy to use ide for all your codes)
-* UGet (IDM for ubuntu)
-
-3. Another thing you might want to install is Foxit_reader for pdfs. If you read lot of research paper this supports annotations and text highlighting. (similar to adobe reader)
+3.Another thing you might want to install is Foxit_reader for pdfs. If you read lot of research paper this supports annotations and text highlighting. (similar to adobe reader)
