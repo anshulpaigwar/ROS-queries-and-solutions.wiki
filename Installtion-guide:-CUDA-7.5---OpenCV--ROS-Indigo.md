@@ -39,7 +39,7 @@ $ cd ~/cuda_samples/1_Utilities/deviceQuery
 $ make
 $ ./deviceQuery
 ````
-If you are luck enough and everything is fine device characteristics should be displayed.
+If you are lucky enough and everything is fine device characteristics should be displayed.
  ***
 Other not so lucky people like me would have to face following problems:
 
@@ -58,7 +58,7 @@ $ sudo apt-get purge --auto-remove nvidia-cuda-toolkit
 $ sudo apt-get remove --purge nvidia-*
 $ sudo rm /etc/X11/xorg.conf
 ````
-Visit the [CUDA Downloads](https://developer.nvidia.com/cuda-downloads) webpage and download the runfile (local) installation file.
+Visit the [CUDA Downloads](https://developer.nvidia.com/cuda-downloads) web page and download the runfile (local) installation file.
 
 *Now take the photo of following commands or open this web page in another device so that you could refer them.*
 
@@ -70,9 +70,9 @@ $ sudo killall Xorg
 $ chmod +x cuda_7.5.18_linux.run
 $ sudo sh cuda_7.5.18_linux.run
 ````
-Now just follow all the command instructions. and choose to install nvidia drivers and cuda both. For people using both integrated grapics card and nvidia grapics card **Make sure you choose not to install opengl libraries.**
+Now just follow all the command instructions. and choose to install Nvidia drivers and cuda both. For people using both integrated graphics card and Nvidia graphics card **Make sure you choose not to install opengl libraries.**
 
-test if the drivers are working by going to your sample directory `cd /usr/local/cuda/samples` and coppy them to your local directories. follow all the process described above to test cuda installation. Run `./deviceQuery` device characteristics should now be dispalyed. **chear up!**
+test if the drivers are working by going to your sample directory `cd /usr/local/cuda/samples` and coppy them to your local directories. follow all the process described above to test cuda installation. Run `./deviceQuery` device characteristics should now be dispalyed. **cheer up!**
 
 Start the GUI
 ''''
