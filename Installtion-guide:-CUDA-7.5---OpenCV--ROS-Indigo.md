@@ -49,7 +49,7 @@ Other not so lucky people like me would have to face following problems:
 
 The problem is that installation through `.deb` debian file is not supported so you must install using `.run` file. A detailed description about the process can be found at following links:
 
-[link-1](https://codeyarns.com/2015/09/25/how-to-install-cuda-7-5-on-ubuntu/), [link-1](http://askubuntu.com/questions/451672/installing-and-testing-cuda-in-ubuntu-14-04), [link-1](https://devtalk.nvidia.com/default/topic/755994/-quot-no-cuda-capable-device-is-detected-quot-with-cuda-gpu-attached/).
+[link-1](https://codeyarns.com/2015/09/25/how-to-install-cuda-7-5-on-ubuntu/), [link-2](http://askubuntu.com/questions/451672/installing-and-testing-cuda-in-ubuntu-14-04), [link-3](https://devtalk.nvidia.com/default/topic/755994/-quot-no-cuda-capable-device-is-detected-quot-with-cuda-gpu-attached/).
 
 You must remove all the nvidia drivers and cuda and Xorg files completely:
 ````
