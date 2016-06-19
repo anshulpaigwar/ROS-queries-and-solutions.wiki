@@ -83,7 +83,8 @@ Setup Environment variables as described above.
 ***
 ## Install OpenCV with cuda:
 
-**OpenCV version: 2.4.9
+**OpenCV version: 2.4.9**
+
 Follow [this](http://blog.aicry.com/ubuntu-14-04-install-opencv-with-cuda/) tutorial to install opencv with cuda.
 
 You might get following error when you execute `make` command:
@@ -96,6 +97,7 @@ Then you have to manually specify your compute capability, which you can find [h
 ````
 
 ### Patching OpenCV:
+
 The OpenCV version 2.4.9 and cuda version 6.5 are not compatible. It requires a few modifications in OpenCV. Edit the file <opencv_dir>/modules/gpu/src/nvidia/core/NCVPixelOperations.hpp in the opencv source code main directory. Remove the keyword "static" from lines 51 to 58, 61 to 68 and from 119 to 133 in it. This is an example: 
 Before:
 ````cpp 	
