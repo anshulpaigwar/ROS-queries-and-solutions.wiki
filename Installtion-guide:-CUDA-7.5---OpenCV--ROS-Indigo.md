@@ -39,4 +39,45 @@ $ cd ~/cuda_samples/1_Utilities/deviceQuery
 $ make
 $ ./deviceQuery
 ````
-If everything is fine device characteristics should be displayed. 
+If you are luck enough and everything is fine device characteristics should be displayed.
+ ***
+Other not so lucky people like me would have to face following problems:
+
+1. Some people might face a **Login Loop** problem: You start Ubuntu and you get the graphical login, but it is being displayed at an extremely low resolution (like 640x480 for example). You login, you see the desktop for a second, something fails and you are thrown back to the graphical login screen.
+
+2. For the people having **Nvidia Geforce Graphics cards with Optimus technology** above stuffs may not work and would get error that no cuda capable device are found on running `./deviceQuery`.
+
+The problem is that installation through `.deb` debian file is not supported so you must install using `.run` file. A detailed description about the process can be found at following links:
+
+[link-1](https://codeyarns.com/2015/09/25/how-to-install-cuda-7-5-on-ubuntu/), [link-1](http://askubuntu.com/questions/451672/installing-and-testing-cuda-in-ubuntu-14-04), [link-1](https://devtalk.nvidia.com/default/topic/755994/-quot-no-cuda-capable-device-is-detected-quot-with-cuda-gpu-attached/).
+
+You must remove all the nvidia drivers and cuda and Xorg files completely:
+````
+$ sudo apt-get remove --auto-remove nvidia-cuda-toolkit
+$ sudo apt-get purge --auto-remove nvidia-cuda-toolkit
+$ sudo apt-get remove --purge nvidia-*
+$ sudo rm /etc/X11/xorg.conf
+````
+Visit the [CUDA Downloads](https://developer.nvidia.com/cuda-downloads) webpage and download the runfile (local) installation file.
+
+*Now take the photo of following commands or open this web page in another device so that you could refer them.*
+
+In order to install from .run file we must kill X process i.e we have to shut GUI. Hit CTL+ALT+F1 to drop to the physical terminal and log in.
+````
+$ cd Downloads
+$ sudo service lightdm stop
+$ sudo killall Xorg
+$ chmod +x cuda_7.5.18_linux.run
+$ sudo sh cuda_7.5.18_linux.run
+````
+Now just follow all the command instructions. and choose to install nvidia drivers and cuda both. For people using both integrated grapics card and nvidia grapics card **Make sure you choose not to install opengl libraries.**
+
+test if the drivers are working by going to your sample directory `cd /usr/local/cuda/samples` and coppy them to your local directories. follow all the process described above to test cuda installation. Run `./deviceQuery` device characteristics should now be dispalyed. **chear up!**
+
+Start the GUI
+''''
+sudo service lightdm start
+''''
+Setup Environment variables as described above.
+
+
