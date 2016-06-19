@@ -18,7 +18,7 @@ $ sudo apt-get install cuda
 ````
 Reboot the system.
 
-** Environment Variables: **
+**Environment Variables:**
 As part of the CUDA environment, you should add the following in the .bashrc file of your home folder.
 
 ````
@@ -30,7 +30,7 @@ export PATH
 ````
 To add this to .bashrc use: `$ gedit ~/.bashrc`
 
-** Test your cuda installation: **
+**Test your cuda installation:**
 Now you can copy the SDK samples into your home directory, and build a test sample.
 ````
 $ mkdir ~/cuda_samples
