@@ -106,3 +106,11 @@ And hit upward arrow command will soon appear.
  * UGet (IDM for ubuntu)
 
 3. Another thing you might consider to install is Foxit_reader for pdfs. If you read lot of research paper this supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
+
+***
+### Rosbag tips:
+1. Always play bag file with --clock to avoid the issues with time stamps:
+````
+$ rosparam set use_sim_time true
+$ rosbag play bagfile.bag --clock --loop
+````
