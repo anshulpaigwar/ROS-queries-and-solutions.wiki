@@ -24,19 +24,7 @@ You can copy the content of a folder /source to another existing folder /dest wi
 
 `cp -a /source/. /dest/`
 ***
-### Convert sensor_msg/pointcloud2 to  pcl::PointCloud\<pcl::PointXYZ> and vise versa:
 
-```c++
-// Convert to PCL data type from ros msg type to pcl/PointCloud<T>  and not the pcl/PointCloud2
-pcl::PointCloud<pcl::PointXYZ>::Ptr cloud (new pcl::PointCloud<pcl::PointXYZ> ());
-pcl::fromROSMsg (*cloud_msg, *cloud);
-
-// Convert back to ros data type
-sensor_msgs::PointCloud2 output;
-pcl::toROSMsg(*cloud, output);
-output.header.frame_id = "velodyne";
-```
-***
 
 ### Configuring ubuntu for a better user experience:
 
