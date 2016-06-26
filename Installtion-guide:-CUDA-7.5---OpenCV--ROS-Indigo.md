@@ -93,9 +93,9 @@ You might get following error when you execute `make` command:
 ````
 Unsupported gpu architecture 'compute_11' CMake Error at
 ````
-Then you have to manually specify your compute capability, which you can find [here](https://developer.nvidia.com/cuda-gpus). To resolve issue just add the following command to your CMAKE arguments: 
+Then you have to manually specify your compute capability, which you can find [here](https://developer.nvidia.com/cuda-gpus). To resolve issue just add `-D CUDA_ARCH_BIN=3.0` to your CMAKE arguments: 
 ````
--D CUDA_ARCH_BIN=3.0
+$ cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D WITH_TBB=ON -D BUILD_NEW_PYTHON_SUPPORT=ON -D WITH_V4L=ON -D INSTALL_C_EXAMPLES=ON -D INSTALL_PYTHON_EXAMPLES=ON -D BUILD_EXAMPLES=ON -D WITH_QT=ON -D WITH_OPENGL=ON -D ENABLE_FAST_MATH=1 -D CUDA_FAST_MATH=1 -D WITH_CUBLAS=1 -D CUDA_ARCH_BIN=3.0.. 
 ````
 
 ### Patching OpenCV:
@@ -112,5 +112,4 @@ template<> inline __host__ __device__ Ncv8u  _pixMaxVal<Ncv8u>()  {return UCHAR_
 template<> inline __host__ __device__ Ncv16u _pixMaxVal<Ncv16u>() {return USHRT_MAX;}
 ````
 Now you can execute `make` command and error should be resovled.
-
 
