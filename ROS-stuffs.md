@@ -6,7 +6,19 @@ This page provides with useful ROS tricks and tips:
 3. [ROS cheatsheet](http://www.clearpathrobotics.com/ros-cheat-sheet)
 
 ***
+### Convert sensor_msg/pointcloud2 to  pcl::PointCloud\<pcl::PointXYZ> and vise versa:
 
+```c++
+// Convert to PCL data type from ros msg type to pcl/PointCloud<T>  and not the pcl/PointCloud2
+pcl::PointCloud<pcl::PointXYZ>::Ptr cloud (new pcl::PointCloud<pcl::PointXYZ> ());
+pcl::fromROSMsg (*cloud_msg, *cloud);
+
+// Convert back to ros data type
+sensor_msgs::PointCloud2 output;
+pcl::toROSMsg(*cloud, output);
+output.header.frame_id = "velodyne";
+```
+***
 ### Check frame_id of pointcloud:
 Run the following on terminal but substitute <point_cloud_topic> with appropriate topic name:
 ```
