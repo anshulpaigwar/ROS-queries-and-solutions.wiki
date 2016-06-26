@@ -1,31 +1,5 @@
 Welcome to the ROS-queries-and-solutions wiki!
 
-## Remove directory contents:
-To remove the folder with all its contents(including all interior folders):
-
-`rm -rf /path/to/directory`
-
-To remove all the contents of the folder(including all interior folders) but not the folder itself:
-
-`rm -rf /path/to/directory/*`
-
-To remove all the "files" from inside a folder(not removing interior folders):
-
-`rm -f /path/to/directory/*`
-
-rm - stands for "remove"
-
--f - stands for "force" which is helpful when you don't want to be asked/prompted if you want to remove an archive, for example.
-
--r - stands for "recursive" which means that you want to go recursively down every folder and remove everything.
-***
-##Copy all content from one directory to another:
-You can copy the content of a folder /source to another existing folder /dest with the command
-
-`cp -a /source/. /dest/`
-***
-
-
 ## Configuring ubuntu for a better user experience:
 
 ### Here are few things you should do while installing ubuntu: 
@@ -83,9 +57,27 @@ Go to software center and install following:
  * Foxit_reader for pdfs. If you read lot of research paper Foxit supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
 
 ***
-### Rosbag tips:
-1. Always play bag file with --clock to avoid the issues with time stamps:
-````
-$ rosparam set use_sim_time true
-$ rosbag play bagfile.bag --clock --loop
-````
+## Remove directory contents:
+To remove the folder with all its contents(including all interior folders):
+
+`rm -rf /path/to/directory`
+
+To remove all the contents of the folder(including all interior folders) but not the folder itself:
+
+`rm -rf /path/to/directory/*`
+
+To remove all the "files" from inside a folder(not removing interior folders):
+
+`rm -f /path/to/directory/*`
+
+rm - stands for "remove"
+
+-f - stands for "force" which is helpful when you don't want to be asked/prompted if you want to remove an archive, for example.
+
+-r - stands for "recursive" which means that you want to go recursively down every folder and remove everything.
+***
+##Copy all content from one directory to another:
+You can copy the content of a folder /source to another existing folder /dest with the command
+
+`cp -a /source/. /dest/`
+***
