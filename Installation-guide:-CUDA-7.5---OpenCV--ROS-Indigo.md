@@ -113,3 +113,27 @@ template<> inline __host__ __device__ Ncv16u _pixMaxVal<Ncv16u>() {return USHRT_
 ````
 Now you can execute `make` command and error should be resovled.
 
+## ROS indigo installation:
+
+For more info check ROS indigo installation [tutorial](http://wiki.ros.org/indigo/Installation/Ubuntu).
+Setup your computer to accept software from packages.ros.org. ROS Indigo ONLY supports Saucy (13.10) and Trusty (14.04) for debian packages.
+
+````
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+````
+
+Set up your keys using following command (the available on ros/tutorials doesn't seems to work):
+````
+$ wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
+````
+
+Then:
+````
+$ sudo apt-get update
+$ sudo apt-get install ros-indigo-desktop-full
+$ sudo rosdep init
+$ rosdep update
+$ echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+$ source ~/.bashrc
+$ sudo apt-get install python-rosinstall
+````
