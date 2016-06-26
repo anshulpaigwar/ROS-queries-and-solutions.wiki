@@ -36,7 +36,7 @@ You can copy the content of a folder /source to another existing folder /dest wi
 4. If you are new to ubuntu command line you should go through [this](https://help.ubuntu.com/community/UsingTheTerminal) first.
 
 ### Following things are my personal recommendations are optional but these things would surely make your life easy: 
-#### An extremely handy tool:: Incremental history searching:
+#### Extremely handy tool:: Incremental history searching:
 
 In terminal enter:
 ````
@@ -65,10 +65,10 @@ fo
 ````
 And hit upward arrow command will soon appear.
 ***
-#### An extremely handy tool:: scroll click to paste:
+#### Extremely handy tool:: scroll click to paste:
 Whenever you select any text in ubuntu it automatically gets stored in your clipboard (separate one from Ctrl+c) and it stays there till you select another text. You can use scroll click to paste it wherever you want and as many time you want.
 
-Just select any command(text) from your browser, open terminal and press scroll-click in terminal...Voila you pasted in terminal. It is useful while instaling software and you have to copy and paste lots of commands. **So always use mouse with ubuntu**
+Just select any command(text) from your browser, open terminal and press scroll-click in terminal...Voila! you pasted in terminal. It is useful while installing software and you have to copy and paste lots of commands. **So always use mouse with ubuntu.**
 
 For more info check this [link](http://askubuntu.com/questions/167570/how-does-middle-click-paste-work)
 
