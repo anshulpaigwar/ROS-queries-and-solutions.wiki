@@ -75,9 +75,11 @@ Now just follow all the command instructions. and choose to install Nvidia drive
 test if the drivers are working by going to your sample directory `cd /usr/local/cuda/samples` and coppy them to your local directories. follow all the process described above to test cuda installation. Run `./deviceQuery` device characteristics should now be dispalyed. **cheer up!**
 
 Start the GUI
-''''
+
+````
 sudo service lightdm start
-''''
+````
+
 Setup Environment variables as described above.
 
 ***
