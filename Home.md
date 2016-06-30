@@ -84,18 +84,56 @@ You can copy the content of a folder /source to another existing folder /dest wi
 
 ## Installations in ubuntu:
 This is something very important that most of the people don't understand and just blindly copy paste the commands from websites to install Softwares and libraries in ubuntu.
-The easy installation process and linking of libraries actually makes ubuntu superior than Windows and hence is preferred choice of developers.
+The easy installation process and linking of libraries actually make ubuntu superior to Windows and hence is the preferred choice of developers.
 
-### APT:
+Well, there are two different type of installation using **Pre-built Binaries** or installation from **source**. You can find a detailed comparison between them [here](http://unix.stackexchange.com/questions/152346/what-is-the-difference-between-building-from-source-and-using-an-install-package).
+
+### Installation using prebuilt binaries:
+All software are programs, which are also called source packages. So all source packages need to be built first, to run on your system.
+The binary packages are one that are already build from source by someone with general features and parameters provided in the software so that a large number of users can install and use it.
+
+#### 1. APT:
 APT (the Advanced Packaging Tool) is an evolution of the Debian .deb software packaging system. It is a rapid, practical, and efficient way to install packages on your system. Dependencies are managed automatically, configuration files are maintained, and upgrades and downgrades are handled carefully to ensure system stability.
 
 Basically, it's the official command line tool provided and managed by team Ubuntu to help you install Softwares.
+
 **So what Softwares can I install through APT??**
+
 The of Softwares you can install using APT are limited. The list of Softwares/libraries are managed by team Ubuntu are chosen after rigorous testing that they won't affect your system stability. You can find the list by using following command:
 ````
 $ apt-cache pkgnames
 ```` 
 The list is stored in apt cache offline and you can search them. But you need internet connection to install them.
+
 `$ sudo apt-get update` updates the apt cache list and version of Softwares you can install.
-`$ sudo apt-get install pkgnames` command downlods packages form ubuntu servers and install them.
-`$ sudo apt-get upgrade` command actually compares the version of all the packages that are installed in your system with the version in apt cache and upgrades them if they are lower version. 
+
+`$ sudo apt-get install pkgnames` command downloads packages from ubuntu servers and installs them.
+
+`$ sudo apt-get upgrade` command actually compares the version of all the packages that are installed in your system with the version in apt cache and upgrades them if they are at the lower version.
+
+I highly recommend you to go through these tutorials fo a better understanding: [link-1](http://www.computerhope.com/unix/apt-get.htm), [link-2](http://www.tecmint.com/useful-basic-commands-of-apt-get-and-apt-cache-for-package-management/).
+
+Binary packages are ones which have been made specifically for one type of computer, or architecture. Ubuntu supports the x86 (i386 or i686), AMD64 and PPC architectures. By using APT correct binary packages will be used automatically, so you don't have to worry about picking the right ones. 
+
+#### 2. Software center:
+Software center is official GUI tool by team Ubuntu an alternative to APT command line tool for those who do not want to install software using command line. So you can search and install every damn library from software center that you can also do with APT.
+
+#### 3. aptitude:
+Aptitude is another command line tool for installation and managing packages similar to apt-get with many added functionalities such as handling dependencies issues more smartly than apt-get. 
+
+#### 4. Synaptic Package manager:
+It is another GUI tool to install and manage your packages similar to software center but with some added functionalities such as finding and repairing broken packages.
+
+#### 5. Debian Packages:
+**What if you want to install a software that is not available in apt-cache??**
+Surely team Ubuntu cannot go through testing of all the available packages and hence there are limited number of packages in apt-cache. So other developers use Debian package format(.deb) to pack their software for easy distribution and installation. They are standard UNIX archives. You can download .deb files from the websites of developers.
+
+**dpkg** is a low-level system tool to extract, analyse, unpack and install or remove .deb files.
+
+`$ sudo dpkg -i pkgname.deb` command installs the package.
+
+For more information please go through [this](http://www.thegeekstuff.com/2010/06/install-remove-deb-package/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+TheGeekStuff+(The+Geek+Stuff)) tutorial.
+
+All the above mentioned package mangers are advanced interfaces to the Debian packaging system.
+
+Key point: The package installed directly using dpkg in not managed by apt-get i.e if newer version of the package is available it will not be upgraded using `$ sudo apt-get upgrade` unless you add it to your apt repository. A detailed description about this can be found [here](http://askubuntu.com/questions/430756/can-i-manage-dpkg-installed-package-with-apt-get).
