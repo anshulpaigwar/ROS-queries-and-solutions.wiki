@@ -2,12 +2,12 @@ Welcome to the ROS-queries-and-solutions wiki!
 
 ## Configuring ubuntu for a better user experience:
 
-### Here are few things you should do while installing ubuntu: 
+### Here are few things you should follow while installing ubuntu: 
 
-1. If you are a newbie and installing ubuntu first time you should do some study before start with watch few videos example:[video_1](https://www.youtube.com/watch?v=hOz66FC0pWU) [video_2](https://www.youtube.com/watch?v=mOtMOws7GJg) [video_3](https://www.youtube.com/watch?v=K6CXT7spLxg).
+1. If you are a newbie and installing ubuntu for first time you should do some study before start with watch few videos example:[video_1](https://www.youtube.com/watch?v=hOz66FC0pWU) [video_2](https://www.youtube.com/watch?v=mOtMOws7GJg) [video_3](https://www.youtube.com/watch?v=K6CXT7spLxg).
 2. While creating partition during ubuntu installation process important things are to keep swap_area twice the size as your ram and I would also recommend you to manually allocate space for root(/) and home directories (/home). 20 Gb is enough for root (place where ubuntu is installed and all your libraries reside here ) but you should allocate more space to home (place where all your media files exist).
-3. If you are new to linux file system you should read this:[link-1](http://askubuntu.com/questions/138547/how-to-understand-the-ubuntu-file-system-layout) [link-2](https://www.quora.com/What-is-the-purpose-of-each-folder-in-the-root-of-an-Ubuntu-installation).
-4. If you are new to ubuntu command line you should go through [this](https://help.ubuntu.com/community/UsingTheTerminal) first.
+3. If you are new to Linux file system I'll recommend you should read these:[link-1](http://askubuntu.com/questions/138547/how-to-understand-the-ubuntu-file-system-layout) [link-2](https://www.quora.com/What-is-the-purpose-of-each-folder-in-the-root-of-an-Ubuntu-installation).
+4. If you are new to ubuntu command line I'll recommend you to go through [this](https://help.ubuntu.com/community/UsingTheTerminal) tutorial.
 
 ### Following things are my personal recommendations are optional but these things would surely make your life easy: 
 #### Extremely handy tool:: Incremental history searching:
@@ -81,3 +81,21 @@ You can copy the content of a folder /source to another existing folder /dest wi
 
 `cp -a /source/. /dest/`
 ***
+
+## Installations in ubuntu:
+This is something very important that most of the people don't understand and just blindly copy paste the commands from websites to install Softwares and libraries in ubuntu.
+The easy installation process and linking of libraries actually makes ubuntu superior than Windows and hence is preferred choice of developers.
+
+### APT:
+APT (the Advanced Packaging Tool) is an evolution of the Debian .deb software packaging system. It is a rapid, practical, and efficient way to install packages on your system. Dependencies are managed automatically, configuration files are maintained, and upgrades and downgrades are handled carefully to ensure system stability.
+
+Basically, it's the official command line tool provided and managed by team Ubuntu to help you install Softwares.
+**So what Softwares can I install through APT??**
+The of Softwares you can install using APT are limited. The list of Softwares/libraries are managed by team Ubuntu are chosen after rigorous testing that they won't affect your system stability. You can find the list by using following command:
+````
+$ apt-cache pkgnames
+```` 
+The list is stored in apt cache offline and you can search them. But you need internet connection to install them.
+`$ sudo apt-get update` updates the apt cache list and version of Softwares you can install.
+`$ sudo apt-get install pkgnames` command downlods packages form ubuntu servers and install them.
+`$ sudo apt-get upgrade` command actually compares the version of all the packages that are installed in your system with the version in apt cache and upgrades them if they are lower version. 
