@@ -1,16 +1,16 @@
 Welcome to the ROS-queries-and-solutions wiki!
 
-## Configuring ubuntu for a better user experience:
+# Configuring ubuntu for a better user experience:
 
-### Here are few things you should follow while installing ubuntu: 
+## Here are few things you should follow while installing ubuntu: 
 
 1. If you are a newbie and installing ubuntu for first time you should do some study before start with watch few videos example:[video_1](https://www.youtube.com/watch?v=hOz66FC0pWU) [video_2](https://www.youtube.com/watch?v=mOtMOws7GJg) [video_3](https://www.youtube.com/watch?v=K6CXT7spLxg).
 2. While creating partition during ubuntu installation process important things are to keep swap_area twice the size as your ram and I would also recommend you to manually allocate space for root(/) and home directories (/home). 20 Gb is enough for root (place where ubuntu is installed and all your libraries reside here ) but you should allocate more space to home (place where all your media files exist).
 3. If you are new to Linux file system I'll recommend you should read these:[link-1](http://askubuntu.com/questions/138547/how-to-understand-the-ubuntu-file-system-layout) [link-2](https://www.quora.com/What-is-the-purpose-of-each-folder-in-the-root-of-an-Ubuntu-installation).
 4. If you are new to ubuntu command line I'll recommend you to go through [this](https://help.ubuntu.com/community/UsingTheTerminal) tutorial.
 
-### Following things are my personal recommendations are optional but these things would surely make your life easy: 
-#### Extremely handy tool:: Incremental history searching:
+## Following things are my personal recommendations are optional but these things would surely make your life easy: 
+### Extremely handy tool:: Incremental history searching:
 
 In terminal enter:
 ````
@@ -39,14 +39,14 @@ fo
 ````
 And hit upward arrow command will soon appear.
 ***
-#### Extremely handy tool:: scroll click to paste:
+### Extremely handy tool:: scroll click to paste:
 Whenever you select any text in ubuntu it automatically gets stored in your clipboard (separate one from Ctrl+c) and it stays there till you select another text. You can use scroll click to paste it wherever you want and as many time you want.
 
 Just select any command(text) from your browser, open terminal and press scroll-click in terminal...Voila! you pasted in terminal. It is useful while installing software and you have to copy and paste lots of commands. **So always use mouse with ubuntu.**
 
 For more info check this [link](http://askubuntu.com/questions/167570/how-does-middle-click-paste-work)
 
-#### Useful Softwares to install:
+### Useful Softwares to install:
 Go to software center and install following:
  * Chromium browser (definitely the best browser)
  * Synaptic Package manager (very useful to check broken packages and repair them)
@@ -57,6 +57,9 @@ Go to software center and install following:
  * Foxit_reader for pdfs. If you read lot of research paper Foxit supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
 
 ***
+
+# Useful Ubuntu Commands to remember:
+
 ## Remove directory contents:
 To remove the folder with all its contents(including all interior folders):
 
@@ -82,17 +85,17 @@ You can copy the content of a folder /source to another existing folder /dest wi
 `cp -a /source/. /dest/`
 ***
 
-## Installations in ubuntu:
+# Installations in ubuntu:
 This is something very important that most of the people don't understand and just blindly copy paste the commands from websites to install Softwares and libraries in ubuntu.
 The easy installation process and linking of libraries actually make ubuntu superior to Windows and hence is the preferred choice of developers.
 
 Well, there are two different type of installation using **Pre-built Binaries** or installation from **source**. You can find a detailed comparison between them [here](http://unix.stackexchange.com/questions/152346/what-is-the-difference-between-building-from-source-and-using-an-install-package).
 
-### Installation using prebuilt binaries:
+## Installation using prebuilt binaries:
 All software are programs, which are also called source packages. So all source packages need to be built first, to run on your system.
 The binary packages are one that are already build from source by someone with general features and parameters provided in the software so that a large number of users can install and use it.
 
-#### 1. APT:
+### 1. APT:
 APT (the Advanced Packaging Tool) is an evolution of the Debian .deb software packaging system. It is a rapid, practical, and efficient way to install packages on your system. Dependencies are managed automatically, configuration files are maintained, and upgrades and downgrades are handled carefully to ensure system stability.
 
 Basically, it's the official command line tool provided and managed by team Ubuntu to help you install Softwares.
@@ -115,20 +118,21 @@ I highly recommend you to go through these tutorials fo a better understanding: 
 
 Binary packages are ones which have been made specifically for one type of computer, or architecture. Ubuntu supports the x86 (i386 or i686), AMD64 and PPC architectures. By using APT correct binary packages will be used automatically, so you don't have to worry about picking the right ones. 
 
-#### 2. Software center:
+### 2. Software center:
 Software center is official GUI tool by team Ubuntu an alternative to APT command line tool for those who do not want to install software using command line. So you can search and install every damn library from software center that you can also do with APT.
 
-#### 3. aptitude:
+### 3. aptitude:
 Aptitude is another command line tool for installation and managing packages similar to apt-get with many added functionalities such as handling dependencies issues more smartly than apt-get. 
 
-#### 4. Synaptic Package manager:
+### 4. Synaptic Package manager:
 It is another GUI tool to install and manage your packages similar to software center but with some added functionalities such as finding and repairing broken packages.
 
-#### 5. Debian Packages:
+### 5. Debian Packages:
 **What if you want to install a software that is not available in apt-cache??**
-Surely team Ubuntu cannot go through testing of all the available packages and hence there are limited number of packages in apt-cache. So other developers use Debian package format(.deb) to pack their software for easy distribution and installation. They are standard UNIX archives. You can download .deb files from the websites of developers.
 
-**dpkg** is a low-level system tool to extract, analyse, unpack and install or remove .deb files.
+Surely team Ubuntu cannot go through testing of all the available packages and hence there are limited number of packages in apt-cache. So developers whose packages could not it make to apt-cache use Debian package format(.deb) to pack their software for easy distribution and installation. Debian is standard UNIX archive. You can download .deb files from the websites of developers.
+
+**dpkg** is a low-level system tool to extract, analyze, unpack and install or remove .deb files.
 
 `$ sudo dpkg -i pkgname.deb` command installs the package.
 
