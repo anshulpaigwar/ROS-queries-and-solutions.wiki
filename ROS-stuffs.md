@@ -4,6 +4,7 @@ This page provides with useful ROS tricks and tips:
 1. [http://correll.cs.colorado.edu/?p=2807](http://correll.cs.colorado.edu/?p=2807)
 2. [https://www.clearpathrobotics.com/assets/guides/ros/](https://www.clearpathrobotics.com/assets/guides/ros/)
 3. [ROS cheatsheet](http://www.clearpathrobotics.com/ros-cheat-sheet)
+4. [Ros tutorial robohow](https://robohow.eu/_media/meetings/first-integration-workshop/ros-tutorial.pdf)
 
 ***
 ## Rosbag tips:
