@@ -158,7 +158,11 @@ $ tar -xvfj <name of tarball with tar.bz2 extension>
 ````
 
 **Always read the Readme file provided with the package before installation.** Readme file generally have valuable information about package dependencies and the steps for compillation and installation of the packages. Usually developers use makefile system to help you build and install the package. Steps involved are as follows:
+
 `$ cd pkgname` get inside the extracted pkg directory
+
 `$ ./configure` This command executes the configuration file which generates makefile according to the information in the file. You can edit configuration file to compile the source code according to your requirement. You may also find that makefile in the package already exist then this process would become unnecessary.
+
 `$ make` command compiles the source code.
+
 `$ make install` command installs the package into your system.
