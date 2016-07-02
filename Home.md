@@ -4,8 +4,8 @@ Welcome to the ROS-queries-and-solutions wiki!
 
 ## Here are few things you should follow while installing ubuntu: 
 
-1. If you are a newbie and installing ubuntu for first time you should do some study before start with watch few videos example:[video_1](https://www.youtube.com/watch?v=hOz66FC0pWU) [video_2](https://www.youtube.com/watch?v=mOtMOws7GJg) [video_3](https://www.youtube.com/watch?v=K6CXT7spLxg).
-2. While creating partition during ubuntu installation process important things are to keep swap_area twice the size as your ram and I would also recommend you to manually allocate space for root(/) and home directories (/home). 20 Gb is enough for root (place where ubuntu is installed and all your libraries reside here ) but you should allocate more space to home (place where all your media files exist).
+1. If you are a newbie and installing ubuntu for the first time I recommend you do some background study to avoid any issues. Watch few videos on installion process example:[video_1](https://www.youtube.com/watch?v=hOz66FC0pWU) [video_2](https://www.youtube.com/watch?v=mOtMOws7GJg) [video_3](https://www.youtube.com/watch?v=K6CXT7spLxg).
+2. While creating partition during ubuntu installation process important things are to keep swap_area twice the size as your ram and I would also recommend you to manually allocate space for root(/) and home directories (/home). 20 Gb is enough for root (the place where ubuntu is installed and all your libraries reside here ) but you should allocate more space to home (the place where all your media files exist).
 3. If you are new to Linux file system I'll recommend you should read these:[link-1](http://askubuntu.com/questions/138547/how-to-understand-the-ubuntu-file-system-layout) [link-2](https://www.quora.com/What-is-the-purpose-of-each-folder-in-the-root-of-an-Ubuntu-installation).
 4. If you are new to ubuntu command line I'll recommend you to go through [this](https://help.ubuntu.com/community/UsingTheTerminal) tutorial.
 
@@ -53,7 +53,7 @@ Go to software center and install following:
  * Synaptic Package manager (very useful to check broken packages and repair them)
  * VLC player (yeah supports all kind of video and music file)
  * Record my desktop (very handy tool to record screen results of your project)
- * Geany (very lightweight and easy to use ide for all your codes). Also install Geany plugins to increase its functionalities(debugger, Version control, Markdown editor, ADD-ONs). Then install Geany themes to change the editor colour to black(reduces strain on eyes).
+ * Geany (very lightweight and easy to use IDE for all your codes). Also, install Geany plugins to increase its functionalities(debugger, Version control, Markdown editor, ADD-ONs). Then install Geany themes to change the editor colour to black(reduces strain on eyes).
  * UGet (IDM for ubuntu)
  * Foxit_reader for pdfs. If you read lot of research paper Foxit supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
 
@@ -142,4 +142,23 @@ For more information please go through [this](http://www.thegeekstuff.com/2010/0
 
 All the above mentioned package mangers are advanced interfaces to the Debian packaging system.
 
-Key point: The package installed directly using dpkg in not managed by apt-get i.e if newer version of the package is available it will not be upgraded using `$ sudo apt-get upgrade` unless you add it to your apt repository. A detailed description about this can be found [here](http://askubuntu.com/questions/430756/can-i-manage-dpkg-installed-package-with-apt-get).
+**Key point:** The package installed directly using dpkg in not managed by apt-get i.e if a new version of the package is available it will not be upgraded using `$ sudo apt-get upgrade` unless you add it to your apt repository. A detailed description about this can be found [here](http://askubuntu.com/questions/430756/can-i-manage-dpkg-installed-package-with-apt-get).
+
+## Installation from Source:
+Unlike pre-built binaries the Source packages are not pre compiled So for installing from source, you need to build the source code yourself. That means you need to take care of the dependencies yourself. Also you need to be aware of all the features of the package so that you can build it accordingly. Advantages of installing form from source are:
+* You can install the latest version and can always stay updated!
+* Install it in a location you wish.
+
+The source code for software on Linux comes in the form of compressed tar files, which typically have either .tar.gz or .tar.bz2 extensions. Download the tar files of packages you wanna install and extract them using following command:
+
+````
+$ tar -xvfz <name of tarball with .tar.gz extension>
+(or)
+$ tar -xvfj <name of tarball with tar.bz2 extension>
+````
+
+**Always read the Readme file provided with the package before installation.** Readme file generally have valuable information about package dependencies and the steps for compillation and installation of the packages. Usually developers use makefile system to help you build and install the package. Steps involved are as follows:
+`$ cd pkgname` get inside the extracted pkg directory
+`$ ./configure` This command executes the configuration file which generates makefile according to the information in the file. You can edit configuration file to compile the source code according to your requirement. You may also find that makefile in the package already exist then this process would become unnecessary.
+`$ make` command compiles the source code.
+`$ make install` command installs the package into your system.
