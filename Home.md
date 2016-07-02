@@ -166,3 +166,6 @@ $ tar -xvfj <name of tarball with tar.bz2 extension>
 `$ make` command compiles the source code.
 
 `$ make install` command installs the package into your system.
+
+For more detailed information on how to install from source please see these tutorials: [link-1](http://www.thegeekstuff.com/2012/06/install-from-source/), 
+[Link-2](http://www.howtogeek.com/105413/how-to-compile-and-install-from-source-on-ubuntu/).
