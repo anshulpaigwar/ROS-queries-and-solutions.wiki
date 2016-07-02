@@ -38,7 +38,8 @@ All I need to do is enter:
 fo
 ````
 And hit upward arrow command will soon appear.
-***
+
+
 ### Extremely handy tool:: scroll click to paste:
 Whenever you select any text in ubuntu it automatically gets stored in your clipboard (separate one from Ctrl+c) and it stays there till you select another text. You can use scroll click to paste it wherever you want and as many time you want.
 
@@ -78,7 +79,8 @@ rm - stands for "remove"
 -f - stands for "force" which is helpful when you don't want to be asked/prompted if you want to remove an archive, for example.
 
 -r - stands for "recursive" which means that you want to go recursively down every folder and remove everything.
-***
+
+
 ##Copy all content from one directory to another:
 You can copy the content of a folder /source to another existing folder /dest with the command
 
