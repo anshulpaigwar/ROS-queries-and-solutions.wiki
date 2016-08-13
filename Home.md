@@ -169,3 +169,27 @@ $ tar -xvfj <name of tarball with tar.bz2 extension>
 
 For more detailed information on how to install from source please see these tutorials: [link-1](http://www.thegeekstuff.com/2012/06/install-from-source/), 
 [Link-2](http://www.howtogeek.com/105413/how-to-compile-and-install-from-source-on-ubuntu/).
+
+# Compile, Build and Run Code!
+
+To make a successfully working peice of software you must understand all the process involed to run your code:
+
+## Build vs compile:
+
+* **Compiling** is the process of converting the high level code to machine level code (object code).
+
+* **Linking** is the act of combining object code with libraries into a raw executable.
+
+* **Building** is the process of converting the high level language to a executable. It would involve compiling and linking. Many compilers handle the linking step automatically after compiling source code.
+
+There is no use in compiling alone as it does not produce the final excutable and hence you need to build always.
+
+## Compiler:
+A compiler is a computer program (or a set of programs) that transforms source code written in a programming language (the source language) into another computer language (the target language), with the latter often having a binary form known as object code.The most common reason for converting source code is to create an executable program.
+
+![Compiler](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/traditionalCompiler.png)
+
+## IDE(Intergrated Development Enviornment):
+
+An integrated development environment (IDE) is a software suite that consolidates the basic tools developers need to write and test software. Typically, an IDE contains a code editor, a compiler or interpreter and a debugger that the developer accesses through a single graphical user interface (GUI).
+
