@@ -189,7 +189,24 @@ A compiler is a computer program (or a set of programs) that transforms source c
 
 ![Compiler](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/traditionalCompiler.png)
 
-## IDE(Intergrated Development Enviornment):
+## IDE(Integrated Development Environment):
 
-An integrated development environment (IDE) is a software suite that consolidates the basic tools developers need to write and test software. Typically, an IDE contains a code editor, a compiler or interpreter and a debugger that the developer accesses through a single graphical user interface (GUI).
+An integrated development environment (IDE) is a software suite that consolidates the basic tools developers need to write and test software. Typically, an IDE contains a code editor, a compiler or interpreter and a debugger that the developer accesses through a single graphical user interface (GUI). Modern IDEs also have intelligent code completion and various other addons. Examples: Geany, Eclipse, NetBeans, Dev-C++, Codeblocks...
 
+## GCC, g++ and gcc:
+
+* GCC: GNU Compiler Collection, Referrers to all the different languages that are supported by the GNU compiler.
+
+* gcc: GNU C Compiler. gcc will compile: .c/.cpp files as C and C++ respectively.
+
+* g++: GNU C++ Compiler. g++ will compile: .c/.cpp files but they will all be treated as C++ files.
+
+In simple words gcc and g++ are peice of software that converts c++ source code into executables through sequence of process compiling, linking and building. IDEs are simple graphical user interfaces that uses g++/gcc compiler to build your code. But you don't need an IDE to compile your code using g++/gcc you can do it through command lines in your terminal!
+
+To compile your c++ code, use:
+
+`$ g++ foo.c -o bar`
+
+foo.c in the example is the name of the program to be compiled. This will produce an executable in the same directory called bar.out ( -o bar specifies the name of the output file) which you can run by typing this in your terminal:
+
+`$ ./bar.out`
