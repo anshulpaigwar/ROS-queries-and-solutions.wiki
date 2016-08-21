@@ -1,7 +1,7 @@
 ###First thing first:
 Go to BIOS setting and turn off **Secure Boot** option. Secure Boot prevents access to Ubuntu kernel files and hence causes Nvidia driver installation to fail.
 
-Verify You Have a CUDA-Capable GPU:
+###Verify You Have a CUDA-Capable GPU:
 ````
 lspci | grep -i nvidia
 ````
@@ -9,7 +9,7 @@ If you do not see any settings, update the PCI hardware database that Linux main
 
 If your graphics card is from NVIDIA and it is listed in [http://developer.nvidia.com/cuda-gpus](http://developer.nvidia.com/cuda-gpus), your GPU is CUDA-capable.
 
-### Easy way:
+### Easy way(Installation using Debian file):
 
 The easiest method is to visit the [CUDA Downloads](https://developer.nvidia.com/cuda-downloads) webpage and download the deb (network) file that matches your Ubuntu. Installing from it is as easy as:
 ````
@@ -22,6 +22,7 @@ $ sudo apt-get install cuda
 Reboot the system.
 
 **Environment Variables:**
+
 As part of the CUDA environment, you should add the following in the .bashrc file of your home folder.
 
 ````
@@ -34,6 +35,7 @@ export PATH
 To add this to .bashrc use: `$ gedit ~/.bashrc`
 
 **Test your cuda installation:**
+
 Now you can copy the SDK samples into your home directory, and build a test sample.
 ````
 $ mkdir ~/cuda_samples
@@ -44,6 +46,9 @@ $ ./deviceQuery
 ````
 If you are lucky enough and everything is fine device characteristics should be displayed.
  ***
+
+### Installation using .run file:
+
 Other not so lucky people like me would have to face following problems:
 
 1. Some people might face a **Login Loop** problem: You start Ubuntu and you get the graphical login, but it is being displayed at an extremely low resolution (like 640x480 for example). You login, you see the desktop for a second, something fails and you are thrown back to the graphical login screen.
@@ -75,12 +80,12 @@ $ sudo sh cuda_7.5.18_linux.run
 ````
 Now just follow all the command instructions. and choose to install Nvidia drivers and cuda both. For people using both integrated graphics card and Nvidia graphics card **Make sure you choose not to install opengl libraries.**
 
-test if the drivers are working by going to your sample directory `cd /usr/local/cuda/samples` and coppy them to your local directories. follow all the process described above to test cuda installation. Run `./deviceQuery` device characteristics should now be dispalyed. **cheer up!**
+test if the drivers are working by going to your sample directory `cd /usr/local/cuda/samples` and coppy them to your local directories. follow all the process described above to test cuda installation. Run `./deviceQuery` device characteristics should now be displayed. **cheer up!**
 
 Start the GUI
 
 ````
-sudo service lightdm start
+$ sudo service lightdm start
 ````
 
 Setup Environment variables as described above.
