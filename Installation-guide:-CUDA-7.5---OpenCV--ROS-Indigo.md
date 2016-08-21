@@ -1,3 +1,6 @@
+###First thing first:
+Go to BIOS setting and turn off **Secure Boot** option. Secure Boot prevents access to Ubuntu kernel files and hence causes Nvidia driver installation to fail.
+
 Verify You Have a CUDA-Capable GPU:
 ````
 lspci | grep -i nvidia
