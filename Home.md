@@ -212,10 +212,33 @@ foo.c in the example is the name of the program to be compiled. This will produc
 `$ ./bar.out`
 
 ## Make and CMake:
-FAQ: We have got IDEs to build my source code. IDEs are very simple to use and have loads of features so what the heck Make and CMake are?? why they are even in existence??
+**FAQ:** We have got IDEs to build my source code. IDEs are very simple to use and have loads of features so what the heck Make and CMake are?? why they are even in existence??
 
-ANS: Consider you are working on a big project comprises a lot of different files. Now you would have to build all the files everytime. Each file might require linking to different libraries. Keeping track of various dependencies while building each file one by one using IDE is practically very difficult.
+**ANS:** Consider you are working on a big project comprises a lot of different files. Now you would have to build all the files everytime. Each file might require linking to different libraries. Keeping track of various dependencies while building each file one by one using IDE is practically very difficult.
 
 Make and CMake are build automation tools that automatically builds executable programs and libraries from source code by reading files called Makefiles and CmakeLists repectively which specify how to derive the target program.
 
 In easy words when working with large number of files you can create a simple list of (names/path) all the different files you want to build and their corresponding dependencies. Then you can use softwares like Make and CMake those read this list and builds all the listed source codes one by one using the given instructions. This means you now just have to call Make/CMake command in your package and everything will get automatically build.
+
+For more detailed description about Make and CMake please follow this [link](https://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
+
+* **Make:** Uses "makefile" to get knowledge of how to build the source code. The reason we need “Make” is because it enables the end user to build and install your package without knowing the details of how it’s done.
+
+* **CMake:** CMake stands for Cross-platform Make. It uses CMakeLists.txt file instead of makefile. For CMake, there are two steps: First, you need to setup your build environment. This creates a makefile or something equivalent depending upon the OS/platform you are using(linux or windows). Second, you perform the actual build in the selected build system.
+So CMake is better than Make!
+
+### Installation using Make:
+`$ ./configure` checks if you have all the required dependencies and creates the Makefile.
+
+`$ make` compiles the software using the rules of the Makefile.
+
+`$ make install` moves the software to the correct location in the filesystem.
+
+### Installation using CMake:
+Download and untar the package and check if it has CMakeLists.txt file in it. If yes then go inside the directory of downloaded package and follow these steps:
+
+`$ mkdir build` make a new folder name "build" for the files generated after building your package.
+
+`$ cd build` change directory to build folder.
+
+`$ cmake ..` This commands tells CMake to build all the file in current directory using the source code in previous directory. ".." specifies to previous directory.
