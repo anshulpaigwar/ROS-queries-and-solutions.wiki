@@ -44,3 +44,11 @@ assert(p == p2);
 int *p = NULL;
 int &r = NULL; //<--- compiling error
 ```
+
+## The Holy Modulus operator and programming practices: [Link](https://watchhogstories.wordpress.com/2008/08/11/coding-practices-the-modulus-operator/)
+
+So a few rules to bear in mind which will help you use the operator in practice:-
+* If a / n equals a whole number then a % n  always equals 0
+* If a is less than n then a % n always equals a
+* If a is greater than n then a % n always equals a value between 1 and n-1
+
