@@ -50,12 +50,16 @@ For more info check this [link](http://askubuntu.com/questions/167570/how-does-m
 ### Useful Softwares to install:
 Go to software center and install following:
  * Chromium browser (definitely the best browser)
- * Synaptic Package manager (very useful to check broken packages and repair them)
+ * [Synaptic Package manager](https://apps.ubuntu.com/cat/applications/synaptic/) (very useful to check broken packages and repair them)
  * VLC player (yeah supports all kind of video and music file)
- * Record my desktop (very handy tool to record screen results of your project)
- * Geany (very lightweight and easy to use IDE for all your codes). Also, install Geany plugins to increase its functionalities(debugger, Version control, Markdown editor, ADD-ONs). Then install Geany themes to change the editor colour to black(reduces strain on eyes).
- * UGet (IDM for ubuntu)
- * Foxit_reader for pdfs. If you read lot of research paper Foxit supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
+ * [Record my desktop](https://apps.ubuntu.com/cat/applications/gtk-recordmydesktop/) (very handy tool to record screen results of your project)
+ * [Geany](https://www.geany.org/) (very lightweight and easy to use IDE for all your codes). Also, install Geany plugins to increase its functionalities(debugger, Version control, Markdown editor, ADD-ONs). Then install Geany [themes](https://hacklog.mu/geany-getting-dark-themes/) to change the editor color to black(reduces strain on eyes).
+
+Yes! there are other better editors than Geany like sublime Text editor or JetBrains CLions or spider or QT, but I found Geany have right balance of all the various features in other IDEs.
+
+ * [UGet](https://apps.ubuntu.com/cat/applications/precise/uget/)  (IDM for ubuntu)
+ * [Foxit Reader](https://www.foxitsoftware.com/products/pdf-reader/) for pdfs. If you read lot of research paper Foxit supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
+ * [Terminator](https://apps.ubuntu.com/cat/applications/precise/terminator/)  (alternate for terminal with features like have multiple terminals in one window very essential/handy when using ROS launching multiple nodes)
 
 ***
 
