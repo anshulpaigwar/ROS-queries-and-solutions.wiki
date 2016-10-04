@@ -1,7 +1,7 @@
 Welcome to the stereovision wiki!
 
 # Pointclouds generation using Point Grey Bumblebee XB3:
-![Bumblebee XB3](https://github.com/anshulpaigwar/stereovision/blob/master/wiki/bumblebee.jpg)
+![Bumblebee XB3](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/wiki/bumblebee.jpg)
 
 The Bumblebee® XB3 is a 3-sensor multi-baseline IEEE-1394b (800Mb/s) stereo camera designed for improved flexibility and accuracy. It features 1.3 mega-pixel sensors and has two baselines available for stereo processing. The extended baseline and high resolution provide more precision at longer ranges, while the narrow baseline improves close range matching and minimum-range limitations.
 
@@ -9,19 +9,19 @@ Bumblebee datasheet: [bumblebee_XB3.pdf](https://www.ptgrey.com/support/download
 
 ##Basic walkthrough:
 
-![PCL from stereo](https://github.com/anshulpaigwar/stereovision/blob/master/wiki/pcl%20from%20stereo.png?raw=true)
+![PCL from stereo](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/wiki/pcl%20from%20stereo.png?raw=true)
 
 ##Comparision of various Stereo Matching algorithms:
 
-![compare1](https://github.com/anshulpaigwar/stereovision/blob/master/wiki/comparision1.png?raw=true)
+![compare1](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/wiki/comparision1.png?raw=true)
 
-![compare2](https://github.com/anshulpaigwar/stereovision/blob/master/wiki/comparision2.png?raw=true)
+![compare2](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/wiki/comparision2.png?raw=true)
 
 ## Connecting bumblebee XB3 to your desktop:
 
 As mentioned in the datasheet Bumblebee XB3 has a standard 9-pin IEEE-1394b (also known as [FireWire](https://en.wikipedia.org/wiki/IEEE_1394)) connector that is used for data transmission, camera control and powering the camera. To connect it to the desktop you must have a PCI card, I used _[2-Port OHCI FWB1G-PCI01 1.1 IEEE FireWire 800 PCI Host Adapter Card FWB-PCI02](https://www.amazon.com/2-Port-FWB1G-PCI01-FireWire-Adapter-FWB-PCI02/dp/images/B00DYYPEKU?ie=UTF8&*Version*=1&*entries*=0)_. You must also have a free PCI slot in your motherboard compatible with your card. PCI card I used supports both PCI and PCI-x.
 
-<img src="https://www.firefold.com/Assets/Adapters/FireWire_Adapters/FW-9PF-4PF-ADPT-9P-End.jpg" width="200"><img src="https://github.com/anshulpaigwar/stereovision/blob/master/wiki/pci%20card.jpg" width="200"><img src="https://github.com/anshulpaigwar/stereovision/blob/master/wiki/pci-slots.jpg" width="300">
+<img src="https://www.firefold.com/Assets/Adapters/FireWire_Adapters/FW-9PF-4PF-ADPT-9P-End.jpg" width="200"><img src="https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/wiki/pci%20card.jpg" width="200"><img src="https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/wiki/pci-slots.jpg" width="300">
 
 ## Installations and setup:
 Following setup was used for this experiment:
@@ -148,7 +148,7 @@ Since we have three cameras we can have following combinations for stereo:
 
 Follow [this](http://wiki.ros.org/camera_calibration/Tutorials/StereoCalibration) for stereo camera calibration. Follow the instructions for naming convention as mentioned in first step.
 
-![calib](https://github.com/anshulpaigwar/stereovision/blob/master/wiki/cam_calib.png?raw=true)
+![calib](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/wiki/cam_calib.png?raw=true)
 
 ## Pointcloud generation:
 Start the stereo_image_proc node in any of the THREE stereo_camera namespaces, say:
@@ -177,4 +177,4 @@ $ rosrun rqt_reconfigure rqt_reconfigure
 In the drop-down menu, choose /camera/stereo_camera_LC/stereo_image_proc_XXX. Change the different parameters to get the better pointclouds.
 
 ## Results:
-![results](https://github.com/anshulpaigwar/stereovision/blob/master/wiki/results.png?raw=true)
+![results](https://github.com/anshulpaigwar/ROS-queries-and-solutions/blob/master/wiki/results.png?raw=true)
