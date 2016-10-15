@@ -49,18 +49,26 @@ For more info check this [link](http://askubuntu.com/questions/167570/how-does-m
 
 ### Useful Softwares to install:
 Go to software center and install following:
- * Chromium browser (definitely the best browser)
- * [Synaptic Package manager](https://apps.ubuntu.com/cat/applications/synaptic/) (very useful to check broken packages and repair them)
- * VLC player (yeah supports all kind of video and music file)
- * [Record my desktop](https://apps.ubuntu.com/cat/applications/gtk-recordmydesktop/) (very handy tool to record screen results of your project)
- * [Geany](https://www.geany.org/) (very lightweight and easy to use IDE for all your codes). Also, install Geany plugins to increase its functionalities(debugger, Version control, Markdown editor, ADD-ONs). Then install Geany [themes](https://hacklog.mu/geany-getting-dark-themes/) to change the editor color to black(reduces strain on eyes).
+* Chromium browser (definitely the best browser)
+* [Synaptic Package manager](https://apps.ubuntu.com/cat/applications/synaptic/) (very useful to check broken packages and repair them)
+* VLC player (yeah supports all kind of video and music file)
+* [Record my desktop](https://apps.ubuntu.com/cat/applications/gtk-recordmydesktop/) (very handy tool to record screen results of your project)
+* [Geany](https://www.geany.org/) (very lightweight and easy to use IDE for all your codes). Also, install Geany plugins to increase its functionalities(debugger, Version control, Markdown editor, ADD-ONs). Then install Geany [themes](https://hacklog.mu/geany-getting-dark-themes/) to change the editor color to black(reduces strain on eyes).
 
 Yes! there are other better editors than Geany like sublime Text editor or JetBrains CLions or spider or QT, but I found Geany have right balance of all the various features in other IDEs.
 
- * [UGet](https://apps.ubuntu.com/cat/applications/precise/uget/)  (IDM for ubuntu)
- * [Foxit Reader](https://www.foxitsoftware.com/products/pdf-reader/) for pdfs. If you read lot of research paper Foxit supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
- * [Terminator](https://apps.ubuntu.com/cat/applications/precise/terminator/)  (alternate for terminal with features like have multiple terminals in one window very essential/handy when using ROS launching multiple nodes)
+* [UGet](https://apps.ubuntu.com/cat/applications/precise/uget/)  (IDM for ubuntu)
+* [Foxit Reader](https://www.foxitsoftware.com/products/pdf-reader/) for pdfs. If you read lot of research paper Foxit supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
+* [Terminator](https://apps.ubuntu.com/cat/applications/precise/terminator/)  (alternate for terminal with features like have multiple terminals in one window very essential/handy when using ROS launching multiple nodes)
+
 [Guide To Configure Terminator](http://www.linuxnov.com/the-complete-guide-to-configure-terminator-terminal-emulator-layouts/)
+
+* [Inkscape](https://inkscape.org/en/) (Insanely awesome and free tool for vector graphics editing very essential for making diagrams for a research paper. Alternative for Adobe Illustrator and supports windows mac and linux OS)
+
+* [Gimp](https://apps.ubuntu.com/cat/applications/gimp/) (Free alternative for Adobe Photoshop)
+* [LYX](http://www.lyx.org/) Unlike MS-Word, LYX is a document processor and supports LaTeX. It is very good tool for writing research papers without bothering about formating. It's a middle ground between Word and LaTeX. Also supports windows.
+* [Jabref](https://help.ubuntu.com/community/JabRef) (Best lightweight, minimilastic and powerful reference manager for writing research work)
+
 
 ***
 
