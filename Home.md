@@ -99,7 +99,7 @@ Well, there are two different type of installation using **Pre-built Binaries** 
 
 ## Installation using prebuilt binaries:
 All software are programs, which are also called source packages. So all source packages need to be built first, to run on your system.
-The binary packages are one that are already build from source by someone with general features and parameters provided in the software so that a large number of users can install and use it.
+The binary packages are ones that are already build from source by someone with general features and parameters provided in the software so that a large number of users can install and use it.
 
 ### 1. APT:
 APT (the Advanced Packaging Tool) is an evolution of the Debian .deb software packaging system. It is a rapid, practical, and efficient way to install packages on your system. Dependencies are managed automatically, configuration files are maintained, and upgrades and downgrades are handled carefully to ensure system stability.
@@ -131,14 +131,14 @@ Software center is official GUI tool by team Ubuntu an alternative to APT comman
 Aptitude is another command line tool for installation and managing packages similar to apt-get with many added functionalities such as handling dependencies issues more smartly than apt-get. 
 
 ### 4. Synaptic Package manager:
-It is another GUI tool to install and manage your packages similar to software center but with some added functionalities such as finding and repairing broken packages.
+It is another GUI tool to install and manage your packages similar to software centre but with some added functionalities such as finding and repairing broken packages.
 
 ### 5. Debian Packages:
 **What if you want to install a software that is not available in apt-cache??**
 
 Surely team Ubuntu cannot go through testing of all the available packages and hence there are limited number of packages in apt-cache. So developers whose packages could not it make to apt-cache use Debian package format(.deb) to pack their software for easy distribution and installation. Debian is standard UNIX archive. You can download .deb files from the websites of developers.
 
-**dpkg** is a low-level system tool to extract, analyze, unpack and install or remove .deb files.
+**dpkg** is a low-level system tool to extract, analyse, unpack and install or remove .deb files.
 
 `$ sudo dpkg -i pkgname.deb` command installs the package.
 
@@ -147,6 +147,19 @@ For more information please go through [this](http://www.thegeekstuff.com/2010/0
 All the above mentioned package mangers are advanced interfaces to the Debian packaging system.
 
 **Key point:** The package installed directly using dpkg in not managed by apt-get i.e if a new version of the package is available it will not be upgraded using `$ sudo apt-get upgrade` unless you add it to your apt repository. A detailed description about this can be found [here](http://askubuntu.com/questions/430756/can-i-manage-dpkg-installed-package-with-apt-get).
+
+### 6. PPA(Personal Package Archives):
+A PPA, or Personal Package Archive, is a collection of packages not included in Ubuntu by defaul but are thosted on the Launchpad servers. Unlike packages installed using .deb files, PPA allows us to built and manage these non-standard packages using apt-get. Developers developing new version of a package first upload them as PPA for others to download and test/try their new packages. So with PPA you always have latest version of a package but since these packages are still under development stage they might be buggy. So you must be careful when you install them.
+
+Tutorial:[What Is An Ubuntu PPA & Why Would I Want To Use One?](http://www.makeuseof.com/tag/ubuntu-ppa-technology-explained/)
+
+Example: Installing latest version of *Geany* using PPA:
+````
+$ sudo add-apt-repository ppa:geany-dev/ppa
+$ sudo apt-get update
+$ sudo apt-get install geany
+```` 
+The first line adds the PPA to your apt-cache, next you update your cache and finally you install your package.
 
 ## Installation from Source:
 Unlike pre-built binaries the Source packages are not pre compiled So for installing from source, you need to build the source code yourself. That means you need to take care of the dependencies yourself. Also you need to be aware of all the features of the package so that you can build it accordingly. Advantages of installing form from source are:
