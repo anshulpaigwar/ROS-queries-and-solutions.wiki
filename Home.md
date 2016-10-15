@@ -60,6 +60,7 @@ Yes! there are other better editors than Geany like sublime Text editor or JetBr
  * [UGet](https://apps.ubuntu.com/cat/applications/precise/uget/)  (IDM for ubuntu)
  * [Foxit Reader](https://www.foxitsoftware.com/products/pdf-reader/) for pdfs. If you read lot of research paper Foxit supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
  * [Terminator](https://apps.ubuntu.com/cat/applications/precise/terminator/)  (alternate for terminal with features like have multiple terminals in one window very essential/handy when using ROS launching multiple nodes)
+[Guide To Configure Terminator](http://www.linuxnov.com/the-complete-guide-to-configure-terminator-terminal-emulator-layouts/)
 
 ***
 
