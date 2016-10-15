@@ -4,9 +4,9 @@ Welcome to the ROS-queries-and-solutions wiki!
 
 ## Here are few things you should follow while installing ubuntu: 
 
-1. If you are a newbie and installing ubuntu for the first time I recommend you do some background study to avoid any issues. Watch few videos on installion process example:[video_1](https://www.youtube.com/watch?v=hOz66FC0pWU) [video_2](https://www.youtube.com/watch?v=mOtMOws7GJg) [video_3](https://www.youtube.com/watch?v=K6CXT7spLxg).
+1. If you are a newbie and installing ubuntu for the first time I recommend you do some background study to avoid any issues. Watch few videos on installion process example: [video_1](https://www.youtube.com/watch?v=hOz66FC0pWU) [video_2](https://www.youtube.com/watch?v=mOtMOws7GJg) [video_3](https://www.youtube.com/watch?v=K6CXT7spLxg).
 2. While creating partition during ubuntu installation process important things are to keep swap_area twice the size as your ram and I would also recommend you to manually allocate space for root(/) and home directories (/home). 20 Gb is enough for root (the place where ubuntu is installed and all your libraries reside here ) but you should allocate more space to home (the place where all your media files exist).
-3. If you are new to Linux file system I'll recommend you should read these:[link-1](http://askubuntu.com/questions/138547/how-to-understand-the-ubuntu-file-system-layout) [link-2](https://www.quora.com/What-is-the-purpose-of-each-folder-in-the-root-of-an-Ubuntu-installation).
+3. If you are new to Linux file system I'll recommend you should read these: [link-1](http://askubuntu.com/questions/138547/how-to-understand-the-ubuntu-file-system-layout) [link-2](https://www.quora.com/What-is-the-purpose-of-each-folder-in-the-root-of-an-Ubuntu-installation).
 4. If you are new to ubuntu command line I'll recommend you to go through [this](https://help.ubuntu.com/community/UsingTheTerminal) tutorial.
 
 ## Following things are my personal recommendations are optional but these things would surely make your life easy: 
@@ -59,16 +59,12 @@ Yes! there are other better editors than Geany like sublime Text editor or JetBr
 
 * [UGet](https://apps.ubuntu.com/cat/applications/precise/uget/)  (IDM for ubuntu)
 * [Foxit Reader](https://www.foxitsoftware.com/products/pdf-reader/) for pdfs. If you read lot of research paper Foxit supports annotations and text highlighting. (similar to adobe reader) Foxit reader is not available on software center but you can get it from its official website.
-* [Terminator](https://apps.ubuntu.com/cat/applications/precise/terminator/)  (alternate for terminal with features like have multiple terminals in one window very essential/handy when using ROS launching multiple nodes)
-
-[Guide To Configure Terminator](http://www.linuxnov.com/the-complete-guide-to-configure-terminator-terminal-emulator-layouts/)
-
-* [Inkscape](https://inkscape.org/en/) (Insanely awesome and free tool for vector graphics editing very essential for making diagrams for a research paper. Alternative for Adobe Illustrator and supports windows mac and linux OS)
-
+* [Terminator](https://apps.ubuntu.com/cat/applications/precise/terminator/)  (alternate for terminal with features like have multiple terminals in one window very essential/handy when using ROS launching multiple nodes) [Guide To Configure Terminator](http://www.linuxnov.com/the-complete-guide-to-configure-terminator-terminal-emulator-layouts/)
+* [Inkscape](https://inkscape.org/en/) (Insanely awesome and free tool for vector graphics editing, extremly essential for making diagrams for a research paper. Alternative for Adobe Illustrator and supports windows mac and linux OS)
 * [Gimp](https://apps.ubuntu.com/cat/applications/gimp/) (Free alternative for Adobe Photoshop)
-* [LYX](http://www.lyx.org/) Unlike MS-Word, LYX is a document processor and supports LaTeX. It is very good tool for writing research papers without bothering about formating. It's a middle ground between Word and LaTeX. Also supports windows.
-* [Jabref](https://help.ubuntu.com/community/JabRef) (Best lightweight, minimilastic and powerful reference manager for writing research work)
-
+* [LYX](http://www.lyx.org/) Unlike MS-Word, LYX is a document processor and supports LaTeX. It is very good tool for writing research papers without bothering about formatting. It's a middle ground between Word and LaTeX. Also supports windows.
+* [Jabref](https://help.ubuntu.com/community/JabRef) (Best lightweight, minimalistic and powerful reference manager for writing research work)
+* [MEGA](https://mega.nz/) Cloud storage solution like Google Drive but provides 50Gb of free storage and all the files are encrypted and no one can see them. (Though I know encryption is a Myth but something is better than nothing). The best distiguishing feature is you can sync your files and folder by installing  [Mega Sync Client](http://askubuntu.com/questions/545299/how-do-i-install-the-mega-sync-client) something simillar to dropbox. So whenever you make any changes to any file inside the synced folder they also get automatically updated on the cloud too. You can also use it for version control because MEGA keep log of any changes though I wouldn't relying on it. also works with windows!
 
 ***
 
