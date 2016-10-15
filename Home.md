@@ -64,7 +64,7 @@ Yes! there are other better editors than Geany like sublime Text editor or JetBr
 * [Gimp](https://apps.ubuntu.com/cat/applications/gimp/) (Free alternative for Adobe Photoshop)
 * [LYX](http://www.lyx.org/) Unlike MS-Word, LYX is a document processor and supports LaTeX. It is very good tool for writing research papers without bothering about formatting. It's a middle ground between Word and LaTeX. Also supports windows.
 * [Jabref](https://help.ubuntu.com/community/JabRef) (Best lightweight, minimalistic and powerful reference manager for writing research work)
-* [MEGA](https://mega.nz/) Cloud storage solution like Google Drive but provides 50Gb of free storage and all the files are encrypted and no one can see them. (Though I know encryption is a Myth but something is better than nothing). The best distiguishing feature is you can sync your files and folder by installing  [Mega Sync Client](http://askubuntu.com/questions/545299/how-do-i-install-the-mega-sync-client) something simillar to dropbox. So whenever you make any changes to any file inside the synced folder they also get automatically updated on the cloud too. You can also use it for version control because MEGA keep log of any changes though I wouldn't relying on it. also works with windows!
+* [MEGA](https://mega.nz/) Cloud storage solution like Google Drive but provides 50Gb of free storage and all the files are encrypted and no one can see them. (Though I know encryption is a Myth but something is better than nothing). The best distiguishing feature is you can sync your files and folder by installing  [Mega Sync Client](http://askubuntu.com/questions/545299/how-do-i-install-the-mega-sync-client) something simillar to dropbox. So whenever you make any changes to any file inside the synced folder they also get automatically updated on the cloud too. You can also use it for version control because MEGA keep log of any changes though I wouldn't relying on it. Also works with windows!
 
 ***
 
@@ -166,6 +166,8 @@ $ tar -xvfj <name of tarball with tar.bz2 extension>
 For more detailed information on how to install from source please see these tutorials: [link-1](http://www.thegeekstuff.com/2012/06/install-from-source/), 
 [Link-2](http://www.howtogeek.com/105413/how-to-compile-and-install-from-source-on-ubuntu/).
 
+***
+
 # Compile, Build and Run Code!
 
 To make a successfully working peice of software you must understand all the process involed to run your code:
@@ -239,6 +241,8 @@ Download and untar the package and check if it has CMakeLists.txt file in it. If
 
 `$ cmake ..` This commands tells CMake to build all the file in current directory using the source code in previous directory. ".." specifies to previous directory.
 
+***
+
 # Useful Ubuntu Commands to remember:
 
 ## Remove directory contents:
@@ -265,4 +269,3 @@ rm - stands for "remove"
 You can copy the content of a folder /source to another existing folder /dest with the command
 
 `cp -a /source/. /dest/`
-***
