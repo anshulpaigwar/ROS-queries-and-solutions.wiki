@@ -63,33 +63,7 @@ Yes! there are other better editors than Geany like sublime Text editor or JetBr
 
 ***
 
-# Useful Ubuntu Commands to remember:
 
-## Remove directory contents:
-To remove the folder with all its contents(including all interior folders):
-
-`rm -rf /path/to/directory`
-
-To remove all the contents of the folder(including all interior folders) but not the folder itself:
-
-`rm -rf /path/to/directory/*`
-
-To remove all the "files" from inside a folder(not removing interior folders):
-
-`rm -f /path/to/directory/*`
-
-rm - stands for "remove"
-
--f - stands for "force" which is helpful when you don't want to be asked/prompted if you want to remove an archive, for example.
-
--r - stands for "recursive" which means that you want to go recursively down every folder and remove everything.
-
-
-##Copy all content from one directory to another:
-You can copy the content of a folder /source to another existing folder /dest with the command
-
-`cp -a /source/. /dest/`
-***
 
 # Installations in ubuntu:
 This is something very important that most of the people don't understand and just blindly copy paste the commands from websites to install Softwares and libraries in ubuntu.
@@ -259,3 +233,31 @@ Download and untar the package and check if it has CMakeLists.txt file in it. If
 `$ cd build` change directory to build folder.
 
 `$ cmake ..` This commands tells CMake to build all the file in current directory using the source code in previous directory. ".." specifies to previous directory.
+
+# Useful Ubuntu Commands to remember:
+
+## Remove directory contents:
+To remove the folder with all its contents(including all interior folders):
+
+`rm -rf /path/to/directory`
+
+To remove all the contents of the folder(including all interior folders) but not the folder itself:
+
+`rm -rf /path/to/directory/*`
+
+To remove all the "files" from inside a folder(not removing interior folders):
+
+`rm -f /path/to/directory/*`
+
+rm - stands for "remove"
+
+-f - stands for "force" which is helpful when you don't want to be asked/prompted if you want to remove an archive, for example.
+
+-r - stands for "recursive" which means that you want to go recursively down every folder and remove everything.
+
+
+##Copy all content from one directory to another:
+You can copy the content of a folder /source to another existing folder /dest with the command
+
+`cp -a /source/. /dest/`
+***
